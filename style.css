@@ -1,0 +1,35 @@
+a {
+    text-decoration: none;
+}
+a {
+    color: rgb(125, 194, 21);
+ 
+}
+.amanhã {
+    color: brown;
+}
+p 
+{
+    color: rgb(168, 166, 19);
+    margin: 5px 10px;
+}
+.inicio {
+    color: rgb(63, 161, 161);
+    background: rgb(41, 46, 104);
+    padding: 1px;
+    border: solid  rgb(21, 21, 218);
+    border-width: 2px;
+    border-radius: 3px;
+    margin: 2px;
+} div {
+    color: rgb(51, 24, 170);
+    background: rgb(231, 231, 235);
+    padding: 1px;
+    border: solid  rgb(24, 21, 218);
+    border-width: 2px;
+    border-radius: 3px;
+margin: 20px 2px;
+} 
+h1 {
+       margin: 20px 10px;
+}
